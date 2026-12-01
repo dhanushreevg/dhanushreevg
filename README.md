@@ -1,13 +1,28 @@
+
 <!-- ====================================== -->
 <!-- DHANU SHREE | PREMIUM GITHUB PROFILE   -->
 <!-- BURGUNDY EDITION                       -->
 <!-- ====================================== -->
 
-<!-- HERO BANNER -->
+<!-- 1. ANIMATED CODER GIRL -->
 <p align="center">
-  <img src="assets/dhanu-hero-animated.gif" width="100%" alt="Dhanu Shree"/>
+  <img
+    src="assets/dhanu-coder-girl.gif"
+    width="320"
+    alt="Animated coder girl"
+  />
 </p>
 
+<!-- 2. ORIGINAL BURGUNDY HERO BANNER -->
+<p align="center">
+  <img
+    src="assets/dhanu-hero.svg"
+    width="100%"
+    alt="Dhanu Shree - Building Ideas Into Reality"
+  />
+</p>
+
+<!-- SOCIAL LINKS -->
 <p align="center">
   <a href="https://dhanu-portfolio-phi.vercel.app/en">
     <img src="https://img.shields.io/badge/PORTFOLIO-451126?style=for-the-badge&logo=vercel&logoColor=E5B5C7"/>
@@ -56,9 +71,9 @@ I'm passionate about Artificial Intelligence, Machine Learning, Computer Vision 
   <i>Tools, technologies and learning areas I work with.</i>
 </p>
 
-**Programming Languages**
+### 💻 Programming Languages
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Python-451126?style=for-the-badge&logo=python&logoColor=E5B5C7"/>
   <img src="https://img.shields.io/badge/JavaScript-451126?style=for-the-badge&logo=javascript&logoColor=E5B5C7"/>
   <img src="https://img.shields.io/badge/TypeScript-451126?style=for-the-badge&logo=typescript&logoColor=E5B5C7"/>
@@ -67,9 +82,9 @@ I'm passionate about Artificial Intelligence, Machine Learning, Computer Vision 
   <img src="https://img.shields.io/badge/Kotlin-701A3D?style=for-the-badge&logo=kotlin&logoColor=E5B5C7"/>
 </p>
 
-**AI / Machine Learning / Computer Vision**
+### 🤖 AI / Machine Learning / Computer Vision
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Machine_Learning-451126?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/OpenCV-451126?style=for-the-badge&logo=opencv&logoColor=E5B5C7"/>
   <img src="https://img.shields.io/badge/NumPy-451126?style=for-the-badge&logo=numpy&logoColor=E5B5C7"/>
@@ -77,9 +92,9 @@ I'm passionate about Artificial Intelligence, Machine Learning, Computer Vision 
   <img src="https://img.shields.io/badge/Computer_Vision-451126?style=for-the-badge"/>
 </p>
 
-**Web Development**
+### 🌐 Web Development
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/React-451126?style=for-the-badge&logo=react&logoColor=E5B5C7"/>
   <img src="https://img.shields.io/badge/Next.js-451126?style=for-the-badge&logo=next.js&logoColor=E5B5C7"/>
   <img src="https://img.shields.io/badge/Astro-451126?style=for-the-badge&logo=astro&logoColor=E5B5C7"/>
@@ -87,9 +102,9 @@ I'm passionate about Artificial Intelligence, Machine Learning, Computer Vision 
   <img src="https://img.shields.io/badge/Firebase-451126?style=for-the-badge&logo=firebase&logoColor=E5B5C7"/>
 </p>
 
-**Tools & Design**
+### 🎨 Tools & Design
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Git-451126?style=for-the-badge&logo=git&logoColor=E5B5C7"/>
   <img src="https://img.shields.io/badge/GitHub-451126?style=for-the-badge&logo=github&logoColor=E5B5C7"/>
   <img src="https://img.shields.io/badge/Figma-451126?style=for-the-badge&logo=figma&logoColor=E5B5C7"/>
@@ -106,7 +121,8 @@ I'm passionate about Artificial Intelligence, Machine Learning, Computer Vision 
   <i>Ideas transformed into practical experiences.</i>
 </p>
 
-### 01. UrbanMind
+### 01. 🌆 UrbanMind
+
 **AI / Civic Intelligence · Team Contributor**
 
 An AI-powered civic intelligence platform that transforms citizen grievances and public data into ranked, explainable municipal priorities.
@@ -116,7 +132,7 @@ An AI-powered civic intelligence platform that transforms citizen grievances and
 
 `Next.js` `TypeScript` `Gemini` `Leaflet` `Tailwind CSS`
 
-<p>
+<p align="center">
   <a href="https://urban-mind-mauve.vercel.app/">
     <img src="https://img.shields.io/badge/LIVE_DEMO-701A3D?style=for-the-badge"/>
   </a>
@@ -125,7 +141,8 @@ An AI-powered civic intelligence platform that transforms citizen grievances and
   </a>
 </p>
 
-### 02. PPG Tech Symposium 2026
+### 02. 💻 PPG Tech Symposium 2026
+
 **Web Development · Team Contributor**
 
 Official VIYUGAM 2K26 website for the national-level technical symposium at PPG Institute of Technology.
@@ -136,7 +153,7 @@ Official VIYUGAM 2K26 website for the national-level technical symposium at PPG 
 
 `Astro` `TypeScript` `SCSS` `GSAP` `Three.js`
 
-<p>
+<p align="center">
   <a href="https://viyugam2k26.vercel.app/">
     <img src="https://img.shields.io/badge/LIVE_DEMO-701A3D?style=for-the-badge"/>
   </a>
@@ -145,7 +162,8 @@ Official VIYUGAM 2K26 website for the national-level technical symposium at PPG 
   </a>
 </p>
 
-### 03. Endless Book
+### 03. 📚 Endless Book
+
 **Full-Stack / Creative Web · Open-Source Contributor**
 
 A community book of childhood memories where contributors share one memory in exactly three pages.
@@ -155,7 +173,7 @@ A community book of childhood memories where contributors share one memory in ex
 
 `React` `Vite` `TypeScript` `Firebase` `Ktor`
 
-<p>
+<p align="center">
   <a href="https://endless-book-tau.vercel.app/">
     <img src="https://img.shields.io/badge/LIVE_DEMO-701A3D?style=for-the-badge"/>
   </a>
@@ -164,27 +182,29 @@ A community book of childhood memories where contributors share one memory in ex
   </a>
 </p>
 
-### 04. Goose OS Development
+### 04. 🪿 Goose OS Development
+
 **Operating Systems / Systems Development**
 
 A development project exploring operating-system concepts and hands-on low-level software work.
 
 `TypeScript` `Systems Design` `Operating Systems`
 
-<p>
+<p align="center">
   <a href="https://github.com/dhanushreevg/goose-os">
     <img src="https://img.shields.io/badge/VIEW_PROJECT-701A3D?style=for-the-badge&logo=github"/>
   </a>
 </p>
 
-### 05. Face Recognition Attendance System
+### 05. 👁️ Face Recognition Attendance System
+
 **Computer Vision · Academic Project**
 
 An academic project exploring face recognition and attendance automation using computer vision.
 
 `Python` `OpenCV` `Image Processing`
 
-<p>
+<p align="center">
   <a href="https://github.com/dhanushreevg/objectrecognition">
     <img src="https://img.shields.io/badge/VIEW_PROJECT-701A3D?style=for-the-badge&logo=github"/>
   </a>
@@ -202,9 +222,9 @@ An academic project exploring face recognition and attendance automation using c
 
 <h2 align="center">💜 COMMUNITY & LEADERSHIP</h2>
 
-### Kotlin User Group – Coimbatore
+### 💜 Kotlin User Group – Coimbatore
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/COMMUNITY_ORGANISER-701A3D?style=for-the-badge&logo=kotlin&logoColor=E5B5C7"/>
 </p>
 
@@ -214,7 +234,7 @@ Actively involved in organising and supporting the Kotlin developer community in
 - Supporting Kotlin learning and community engagement.
 - Connecting with developers and technology enthusiasts.
 
-### CyberZen Club
+### 🛡️ CyberZen Club
 
 **Member · PPG Institute of Technology**
 
@@ -239,13 +259,21 @@ Student cybersecurity community focused on security awareness, CTF practice and 
 
 <h2 align="center">🎓 EDUCATION</h2>
 
-**Bachelor of Engineering**
+<p align="center">
+  <b>Bachelor of Engineering</b>
+</p>
 
-Computer Science and Engineering
+<p align="center">
+  Computer Science and Engineering
+</p>
 
-PPG Institute of Technology, Coimbatore
+<p align="center">
+  PPG Institute of Technology, Coimbatore
+</p>
 
-`2024 – Present` · Third Year
+<p align="center">
+  <code>2024 – Present</code> · Third Year
+</p>
 
 ---
 
@@ -299,10 +327,20 @@ PPG Institute of Technology, Coimbatore
 
 ---
 
+<!-- FOOTER -->
+
 <p align="center">
   <b>✦ BUILD WITH PURPOSE · LEARN WITH PASSION · GROW TOGETHER ✦</b>
 </p>
 
 <p align="center">
   <i>Thanks for visiting my GitHub profile!</i> 🌸
+</p>
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=701A3D&height=100&section=footer"
+    width="100%"
+    alt="Burgundy decorative footer"
+  />
 </p>
