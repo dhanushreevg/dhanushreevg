@@ -5,7 +5,7 @@
 
 <!-- HERO BANNER -->
 <p align="center">
-  <img src="assets/dhanu-hero.svg" width="100%" alt="Dhanu Shree - Developer Profile"/>
+  <img src="assets/dhanu-hero-animated.gif" width="100%" alt="Dhanu Shree"/>
 </p>
 
 <p align="center">
