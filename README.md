@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/dhanu-hero.svg" width="100%" alt="Dhanu Shree - Developer Profile Banner"/>
+</p>
 <h1 align="center">Hi, I'm Dhanu Shree 👋</h1>
 
 <h3 align="center">
