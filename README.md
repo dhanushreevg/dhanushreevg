@@ -1,21 +1,22 @@
 
-<!-- =====================================================
-     DHANU SHREE | BURGUNDY DEVELOPER PROFILE
-====================================================== -->
+<!-- ================================================= -->
+<!-- DHANU SHREE | PREMIUM GITHUB PROFILE              -->
+<!-- BURGUNDY ANIMATED DEVELOPER EDITION               -->
+<!-- ================================================= -->
 
-<!-- ANIMATED BURGUNDY HERO BANNER -->
+<!-- HERO BANNER: GIRL INSIDE BURGUNDY BANNER -->
 
 <p align="center">
   <img
     src="./assets/dhanu-burgundy-animated-banner.gif"
     width="100%"
-    alt="Dhanu Shree - Building Ideas Into Reality"
+    alt="Dhanu Shree - Burgundy Animated Developer Banner"
   />
 </p>
 
-<h3 align="center">
-  AI / ML Developer | Kotlin Developer | Front-End Enthusiast
-</h3>
+<p align="center">
+  <i>Code with curiosity. Build with purpose. Grow together.</i>
+</p>
 
 <p align="center">
   <a href="https://dhanu-portfolio-phi.vercel.app/en">
@@ -27,7 +28,7 @@
 </p>
 
 <p align="center">
-  <i>Code with curiosity. Build with purpose. Grow together.</i>
+  <img src="https://komarev.com/ghpvc/?username=dhanushreevg&label=PROFILE%20VIEWS&color=701A3D&style=flat-square"/>
 </p>
 
 ---
@@ -36,80 +37,67 @@
 
 <h2 align="center">🌸 ABOUT ME</h2>
 
-Hello! I'm **Dhanu Shree**, a Computer Science and Engineering student at **PSG Institute of Technology, Coimbatore**.
+<p align="center">
+  <b>Learning by building useful things.</b>
+</p>
 
-I'm passionate about Artificial Intelligence, Machine Learning, Computer Vision, Kotlin development, and modern web technologies.
+Hello! I'm **Dhanu Shree**, a third-year Computer Science and Engineering student at PPG Institute of Technology, Coimbatore.
 
-I enjoy exploring new technologies, building creative projects, solving problems, and contributing to the developer community.
+I'm passionate about Artificial Intelligence, Machine Learning, Computer Vision and modern web development. I love exploring new technologies, building practical projects and learning through collaboration.
 
 - 🎓 Computer Science and Engineering student
-- 💻 Interested in AI, ML, Computer Vision and Web Development
-- 🌱 Currently exploring Kotlin and modern development technologies
-- 👩‍💻 Kotlin User Group – Coimbatore Organiser
-- 🤝 Interested in open-source projects and collaboration
-- 🎯 Always learning and building something new
-
----
-
-<!-- COMMUNITY -->
-
-<h2 align="center">💜 COMMUNITY & LEADERSHIP</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Kotlin_User_Group-Coimbatore_Organiser-7F1744?style=for-the-badge&logo=kotlin&logoColor=white"/>
-</p>
-
-<p align="center">
-  Actively contributing to the Kotlin developer community
-  through community engagement, collaboration, and learning.
-</p>
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 👁️ Interested in Computer Vision and Image Processing
+- 💻 Building modern web experiences
+- 💜 Community Organiser – Kotlin User Group, Coimbatore
+- 🌱 Always learning, experimenting and growing
+- 🤝 Interested in open-source contributions
 
 ---
 
 <!-- TECH STACK -->
 
-<h2 align="center">🛠️ TECH STACK</h2>
+<h2 align="center">🛠️ MY TECH STACK</h2>
 
 <h3 align="center">Programming Languages</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,python,java,c,cpp"/>
+  <img src="https://img.shields.io/badge/Python-451126?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kotlin-701A3D?style=for-the-badge&logo=kotlin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-451126?style=for-the-badge&logo=javascript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-451126?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-451126?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-451126?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
+
+<h3 align="center">AI / ML / Computer Vision</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine_Learning-451126?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/OpenCV-451126?style=for-the-badge&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-451126?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-451126?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Computer_Vision-451126?style=for-the-badge"/>
 </p>
 
 <h3 align="center">Web Development</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react"/>
+  <img src="https://img.shields.io/badge/React-451126?style=for-the-badge&logo=react&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Next.js-451126?style=for-the-badge&logo=next.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Astro-451126?style=for-the-badge&logo=astro&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-451126?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-451126?style=for-the-badge&logo=firebase&logoColor=white"/>
 </p>
 
-<h3 align="center">AI / ML & Tools</h3>
+<h3 align="center">Tools & Platforms</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,opencv,git,github,vscode,androidstudio"/>
+  <img src="https://img.shields.io/badge/Git-451126?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-451126?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Figma-451126?style=for-the-badge&logo=figma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-451126?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 </p>
-
----
-
-<!-- WHAT I AM INTERESTED IN -->
-
-<h2 align="center">✨ AREAS OF INTEREST</h2>
-
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <h3>🤖 AI & ML</h3>
-      Exploring intelligent systems and machine learning.
-    </td>
-    <td align="center" width="33%">
-      <h3>👁️ Computer Vision</h3>
-      Building solutions that understand visual information.
-    </td>
-    <td align="center" width="33%">
-      <h3>📱 Kotlin</h3>
-      Exploring modern application development.
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -118,96 +106,140 @@ I enjoy exploring new technologies, building creative projects, solving problems
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 
 <p align="center">
-  Explore my projects and development journey on GitHub.
+  <i>Turning creative ideas into meaningful solutions.</i>
 </p>
 
+### 🌆 UrbanMind
+
+AI-powered civic intelligence platform focused on transforming citizen grievances and public data into meaningful municipal priorities.
+
+**Technologies:** Next.js · TypeScript · Gemini · Leaflet · Tailwind CSS
+
+### 💻 PPG Tech Symposium 2026
+
+Technical symposium website developed for PPG Institute of Technology.
+
+**Technologies:** Astro · TypeScript · SCSS · GSAP · Three.js
+
+### 📚 Endless Book
+
+A collaborative community book where contributors share childhood memories.
+
+**Technologies:** React · Vite · TypeScript · Firebase · Kotlin backend
+
+### 👁️ Face Recognition / Computer Vision
+
+An academic project exploring image processing, face recognition and attendance automation.
+
+**Technologies:** Python · OpenCV · Computer Vision
+
 <p align="center">
-  <a href="https://github.com/dhanushreevg?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-701A3D?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="https://dhanu-portfolio-phi.vercel.app/en">
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_MY_PROJECTS-701A3D?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-<!-- GITHUB STATISTICS -->
+<!-- COMMUNITY -->
 
-<h2 align="center">📊 GITHUB STATISTICS</h2>
+<h2 align="center">💜 COMMUNITY & LEADERSHIP</h2>
+
+### Kotlin User Group – Coimbatore
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=dhanushreevg&show_icons=true&hide_border=true&bg_color=1A0B12&title_color=E5B5C7&icon_color=C77B9B&text_color=F8F0F3"
-    height="180"
-    alt="GitHub statistics"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanushreevg&layout=compact&hide_border=true&bg_color=1A0B12&title_color=E5B5C7&text_color=F8F0F3"
-    height="180"
-    alt="Most used programming languages"
-  />
+  <img src="https://img.shields.io/badge/COMMUNITY_ORGANISER-701A3D?style=for-the-badge&logo=kotlin&logoColor=white"/>
+</p>
+
+Actively involved in organising and supporting the Kotlin developer community in Coimbatore.
+
+- Encouraging developer collaboration.
+- Supporting Kotlin learning and knowledge sharing.
+- Connecting with developers and technology enthusiasts.
+- Helping create an engaging developer community.
+
+### CyberZen Club
+
+Student cybersecurity community focused on security awareness, CTF practice and peer collaboration.
+
+---
+
+<!-- EDUCATION -->
+
+<h2 align="center">🎓 EDUCATION</h2>
+
+<p align="center">
+  <b>Bachelor of Engineering</b>
+  <br/>
+  Computer Science and Engineering
+  <br/>
+  PPG Institute of Technology, Coimbatore
+  <br/>
+  <code>2024 – Present</code>
 </p>
 
 ---
 
-<!-- CONTRIBUTION STREAK -->
+<!-- GITHUB CONTRIBUTION GRAPH -->
 
-<h2 align="center">🔥 CONTRIBUTION STREAK</h2>
+<h2 align="center">📊 MY GITHUB CONTRIBUTIONS</h2>
 
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=dhanushreevg&hide_border=true&background=1A0B12&ring=C77B9B&fire=E5B5C7&currStreakLabel=E5B5C7&sideLabels=E5B5C7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C77B9B"
-    width="65%"
-    alt="GitHub contribution streak"
-  />
+  <i>Consistency creates progress.</i>
 </p>
 
----
-
-<!-- CONTRIBUTION GRAPH -->
-
-<h2 align="center">🌷 MY CONTRIBUTION GRAPH</h2>
+<p align="center">
+  <a href="https://github.com/dhanushreevg">
+    <img
+      src="https://ghchart.rshah.org/701A3D/dhanushreevg"
+      alt="Dhanu Shree GitHub contribution graph"
+      width="100%"
+    />
+  </a>
+</p>
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=dhanushreevg&bg_color=1A0B12&color=E5B5C7&line=C77B9B&point=FFFFFF&area=true&hide_border=true"
-    width="100%"
-    alt="GitHub contribution activity graph"
-  />
+  <a href="https://github.com/dhanushreevg?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-451126?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
 <!-- CONNECT -->
 
-<h2 align="center">💌 LET'S CONNECT</h2>
+<h2 align="center">🤝 LET'S CONNECT</h2>
 
 <p align="center">
-  <a href="https://dhanu-portfolio-phi.vercel.app/en">
-    <img src="https://img.shields.io/badge/My_Portfolio-701A3D?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://github.com/dhanushreevg">
-    <img src="https://img.shields.io/badge/GitHub-451126?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+  Always open to learning, networking and collaborating
+  on exciting technology projects.
 </p>
 
 <p align="center">
-  <i>Open to learning, collaboration, and exciting opportunities!</i>
+  <a href="https://github.com/dhanushreevg">
+    <img src="https://img.shields.io/badge/GITHUB-451126?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://dhanu-portfolio-phi.vercel.app/en">
+    <img src="https://img.shields.io/badge/PORTFOLIO-701A3D?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
-<!-- PROFILE VISITORS -->
+<!-- FOOTER -->
+
+<p align="center">
+  <b>✦ BUILD WITH PURPOSE · LEARN WITH PASSION · GROW TOGETHER ✦</b>
+</p>
+
+<p align="center">
+  <i>Thanks for visiting my GitHub profile!</i> 🌸
+</p>
 
 <p align="center">
   <img
-    src="https://komarev.com/ghpvc/?username=dhanushreevg&label=PROFILE%20VISITORS&color=701A3D&style=for-the-badge"
-    alt="Profile visitors"
+    src="https://capsule-render.vercel.app/api?type=waving&color=701A3D&height=120&section=footer"
+    width="100%"
+    alt="Burgundy footer"
   />
-</p>
-
-<h3 align="center">
-  💗 Thanks for visiting my GitHub profile!
-</h3>
-
-<p align="center">
-  <i>Keep learning. Keep creating. Keep growing.</i>
 </p>
