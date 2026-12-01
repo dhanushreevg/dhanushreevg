@@ -1,19 +1,19 @@
 
-<!-- ====================================== -->
-<!-- DHANU SHREE | PREMIUM GITHUB PROFILE   -->
-<!-- BURGUNDY EDITION                       -->
-<!-- ====================================== -->
+<!-- ================================================= -->
+<!-- DHANU SHREE | PREMIUM GITHUB PROFILE              -->
+<!-- BURGUNDY DEVELOPER EDITION                        -->
+<!-- ================================================= -->
 
-<!-- 1. ANIMATED CODER GIRL -->
+<!-- ANIMATED CODER GIRL -->
 <p align="center">
   <img
     src="assets/dhanu-coder-girl.gif"
-    width="320"
-    alt="Animated coder girl"
+    width="240"
+    alt="Dhanu Shree animated coder girl"
   />
 </p>
 
-<!-- 2. ORIGINAL BURGUNDY HERO BANNER -->
+<!-- ORIGINAL BURGUNDY BANNER -->
 <p align="center">
   <img
     src="assets/dhanu-hero.svg"
@@ -25,13 +25,13 @@
 <!-- SOCIAL LINKS -->
 <p align="center">
   <a href="https://dhanu-portfolio-phi.vercel.app/en">
-    <img src="https://img.shields.io/badge/PORTFOLIO-451126?style=for-the-badge&logo=vercel&logoColor=E5B5C7"/>
+    <img src="https://img.shields.io/badge/PORTFOLIO-701A3D?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="https://github.com/dhanushreevg">
-    <img src="https://img.shields.io/badge/GITHUB-190B12?style=for-the-badge&logo=github&logoColor=E5B5C7"/>
+    <img src="https://img.shields.io/badge/GITHUB-451126?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/dhanu-shree-26282a3a0">
-    <img src="https://img.shields.io/badge/LINKEDIN-451126?style=for-the-badge&logo=linkedin&logoColor=E5B5C7"/>
+    <img src="https://img.shields.io/badge/LINKEDIN-701A3D?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
 
@@ -74,46 +74,46 @@ I'm passionate about Artificial Intelligence, Machine Learning, Computer Vision 
 ### 💻 Programming Languages
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-451126?style=for-the-badge&logo=python&logoColor=E5B5C7"/>
-  <img src="https://img.shields.io/badge/JavaScript-451126?style=for-the-badge&logo=javascript&logoColor=E5B5C7"/>
-  <img src="https://img.shields.io/badge/TypeScript-451126?style=for-the-badge&logo=typescript&logoColor=E5B5C7"/>
-  <img src="https://img.shields.io/badge/HTML5-451126?style=for-the-badge&logo=html5&logoColor=E5B5C7"/>
-  <img src="https://img.shields.io/badge/CSS3-451126?style=for-the-badge&logo=css3&logoColor=E5B5C7"/>
-  <img src="https://img.shields.io/badge/Kotlin-701A3D?style=for-the-badge&logo=kotlin&logoColor=E5B5C7"/>
+  <img src="https://img.shields.io/badge/Python-451126?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-451126?style=for-the-badge&logo=javascript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-451126?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kotlin-701A3D?style=for-the-badge&logo=kotlin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-451126?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-451126?style=for-the-badge&logo=css3&logoColor=white"/>
 </p>
 
-### 🤖 AI / Machine Learning / Computer Vision
+### 🤖 AI / ML / Computer Vision
 
 <p align="center">
   <img src="https://img.shields.io/badge/Machine_Learning-451126?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/OpenCV-451126?style=for-the-badge&logo=opencv&logoColor=E5B5C7"/>
-  <img src="https://img.shields.io/badge/NumPy-451126?style=for-the-badge&logo=numpy&logoColor=E5B5C7"/>
-  <img src="https://img.shields.io/badge/Pandas-451126?style=for-the-badge&logo=pandas&logoColor=E5B5C7"/>
+  <img src="https://img.shields.io/badge/OpenCV-451126?style=for-the-badge&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-451126?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-451126?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/Computer_Vision-451126?style=for-the-badge"/>
 </p>
 
 ### 🌐 Web Development
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-451126?style=for-the-badge&logo=react&logoColor=E5B5C7"/>
-  <img src="https://img.shields.io/badge/Next.js-451126?style=for-the-badge&logo=next.js&logoColor=E5B5C7"/>
-  <img src="https://img.shields.io/badge/Astro-451126?style=for-the-badge&logo=astro&logoColor=E5B5C7"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-451126?style=for-the-badge&logo=tailwindcss&logoColor=E5B5C7"/>
-  <img src="https://img.shields.io/badge/Firebase-451126?style=for-the-badge&logo=firebase&logoColor=E5B5C7"/>
+  <img src="https://img.shields.io/badge/React-451126?style=for-the-badge&logo=react&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Next.js-451126?style=for-the-badge&logo=next.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Astro-451126?style=for-the-badge&logo=astro&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-451126?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-451126?style=for-the-badge&logo=firebase&logoColor=white"/>
 </p>
 
 ### 🎨 Tools & Design
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Git-451126?style=for-the-badge&logo=git&logoColor=E5B5C7"/>
-  <img src="https://img.shields.io/badge/GitHub-451126?style=for-the-badge&logo=github&logoColor=E5B5C7"/>
-  <img src="https://img.shields.io/badge/Figma-451126?style=for-the-badge&logo=figma&logoColor=E5B5C7"/>
-  <img src="https://img.shields.io/badge/Canva-451126?style=for-the-badge&logo=canva&logoColor=E5B5C7"/>
+  <img src="https://img.shields.io/badge/Git-451126?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-451126?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Figma-451126?style=for-the-badge&logo=figma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Canva-451126?style=for-the-badge&logo=canva&logoColor=white"/>
 </p>
 
 ---
 
-<!-- PROJECTS -->
+<!-- FEATURED PROJECTS -->
 
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 
@@ -225,7 +225,7 @@ An academic project exploring face recognition and attendance automation using c
 ### 💜 Kotlin User Group – Coimbatore
 
 <p align="center">
-  <img src="https://img.shields.io/badge/COMMUNITY_ORGANISER-701A3D?style=for-the-badge&logo=kotlin&logoColor=E5B5C7"/>
+  <img src="https://img.shields.io/badge/COMMUNITY_ORGANISER-701A3D?style=for-the-badge&logo=kotlin&logoColor=white"/>
 </p>
 
 Actively involved in organising and supporting the Kotlin developer community in Coimbatore.
@@ -277,25 +277,27 @@ Student cybersecurity community focused on security awareness, CTF practice and 
 
 ---
 
-<!-- GITHUB ACTIVITY -->
+<!-- GITHUB CONTRIBUTIONS -->
 
-<h2 align="center">📊 GITHUB CONTRIBUTION GRAPH</h2>
+<h2 align="center">📊 MY GITHUB CONTRIBUTIONS</h2>
 
 <p align="center">
-  <i>Every contribution is a step forward.</i>
+  <i>Consistency creates progress.</i>
 </p>
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=dhanushreevg&bg_color=10070c&color=e5b5c7&line=c77b9b&point=f8f0f3&area=true&hide_border=true"
+    src="https://ghchart.rshah.org/701A3D/dhanushreevg"
+    alt="Dhanu Shree GitHub contribution graph"
     width="100%"
-    alt="GitHub contribution activity graph"
   />
 </p>
 
 <p align="center">
   <a href="https://github.com/dhanushreevg?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-451126?style=for-the-badge&logo=github&logoColor=E5B5C7"/>
+    <img
+      src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-451126?style=for-the-badge&logo=github&logoColor=white"
+    />
   </a>
 </p>
 
@@ -312,16 +314,13 @@ Student cybersecurity community focused on security awareness, CTF practice and 
 
 <p align="center">
   <a href="https://github.com/dhanushreevg">
-    <img src="https://img.shields.io/badge/GitHub-451126?style=for-the-badge&logo=github&logoColor=E5B5C7"/>
+    <img src="https://img.shields.io/badge/GitHub-451126?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/dhanu-shree-26282a3a0">
-    <img src="https://img.shields.io/badge/LinkedIn-451126?style=for-the-badge&logo=linkedin&logoColor=E5B5C7"/>
+    <img src="https://img.shields.io/badge/LinkedIn-451126?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://dhanu-portfolio-phi.vercel.app/en">
-    <img src="https://img.shields.io/badge/Portfolio-451126?style=for-the-badge&logo=vercel&logoColor=E5B5C7"/>
-  </a>
-  <a href="mailto:dhanushreevg28@gmail.com">
-    <img src="https://img.shields.io/badge/Email-451126?style=for-the-badge&logo=gmail&logoColor=E5B5C7"/>
+    <img src="https://img.shields.io/badge/Portfolio-451126?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
 
